@@ -1,6 +1,7 @@
 # 1.1
 
 * Add support for Stripe
+* Create documentation
 
 # 1.2
 
